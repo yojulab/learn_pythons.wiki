@@ -24,6 +24,7 @@ if 5 > 2:
 
 ## Advanced Function
 |분류 | 설명 | 비고|
+|-- | -- |--|
 |Classes and Inheritance|[Classes](https://www.w3schools.com/python/python_classes.asp), [Inheritance](https://www.w3schools.com/python/python_inheritance.asp), [Polymorphism](https://www.w3schools.com/python/python_polymorphism.asp)|--|
 |[Modules](https://www.w3schools.com/python/python_modules.asp)| -- |--|
 |[Try Except](https://www.w3schools.com/python/python_try_except.asp)| -- |--|
