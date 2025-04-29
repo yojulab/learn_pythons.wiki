@@ -1,3 +1,4 @@
+## Computer Language : Class = Function + (Variables + Primetives)
 - official : https://www.python.org/
 ### 적용 가능 분야
 - web development (server-side)
@@ -10,7 +11,9 @@
 if 5 > 2:
   print("Five is greater than two!")
 ```
-## Beginner Function
+## 주요 구성
+
+### Beginner Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |[Strings](https://www.w3schools.com/python/python_strings.asp) | Slicing, Modify, Format, Escape Characters ||
@@ -19,7 +22,7 @@ if 5 > 2:
 |[Datetime](https://www.w3schools.com/python/python_datetime.asp)| -- |--|
 |[User Input](https://www.w3schools.com/python/python_user_input.asp)| -- |--|
 
-## Intermediate Function
+### Intermediate Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |[Lists](https://www.w3schools.com/python/python_lists.asp)| Access/Change/Remove Items, Loop , Comprehension,   |--|
@@ -28,7 +31,7 @@ if 5 > 2:
 |[Iterators](https://www.w3schools.com/python/python_iterators.asp)| -- |--|
 |Functions | [Functions](https://www.w3schools.com/python/python_functions.asp), [Lambda](https://www.w3schools.com/python/python_lambda.asp) |[10 Levels of Functions](https://python.plainenglish.io/10-levels-of-writing-python-functions-a0a29997ae79)|
 
-## Advanced Function
+### Advanced Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |Classes and Inheritance|[Classes](https://www.w3schools.com/python/python_classes.asp), [Inheritance](https://www.w3schools.com/python/python_inheritance.asp), [Polymorphism](https://www.w3schools.com/python/python_polymorphism.asp)|--|
