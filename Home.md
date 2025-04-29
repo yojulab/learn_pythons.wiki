@@ -16,7 +16,7 @@ if 5 > 2:
 ### Beginner Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|[Strings](https://www.w3schools.com/python/python_strings.asp) | Slicing, Modify, Format, Escape Characters ||
+|[Strings](https://www.w3schools.com/python/python_strings.asp) | [Format](https://www.w3schools.com/python/python_strings_format.asp), Escape Characters ||
 |[If ... Else](https://www.w3schools.com/python/python_conditions.asp)| -- |--|
 |Loops|[While](https://www.w3schools.com/python/python_while_loops.asp), [For](https://www.w3schools.com/python/python_for_loops.asp) |--|
 |[Datetime](https://www.w3schools.com/python/python_datetime.asp)| -- |--|
@@ -28,6 +28,7 @@ if 5 > 2:
 |[Lists](https://www.w3schools.com/python/python_lists.asp)| Access/Change/Remove Items, Loop , Comprehension,   |--|
 |[Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)| Access/Change/Remove Items, Loop , Comprehension,   |--|
 |[Data Types](https://www.w3schools.com/python/python_datatypes.asp) | ..., range, NoneType, [Tuple...](https://www.w3schools.com/python/python_tuples.asp), [Set...](https://www.w3schools.com/python/python_sets.asp) |--|
+|[Strings](https://www.w3schools.com/python/python_strings_slicing.asp)| Slicing Strings, ..., String Methods |--|
 |[Iterators](https://www.w3schools.com/python/python_iterators.asp)| -- |--|
 |Functions | [Functions](https://www.w3schools.com/python/python_functions.asp), [Lambda](https://www.w3schools.com/python/python_lambda.asp) |[10 Levels of Functions](https://python.plainenglish.io/10-levels-of-writing-python-functions-a0a29997ae79)|
 
