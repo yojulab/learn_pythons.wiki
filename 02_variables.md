@@ -1,4 +1,5 @@
-##  conditional statements
+## boolean
+###  conditional statements
 
 연산자 | 의미 | 설명 예시
 -- | -- | --
