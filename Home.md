@@ -5,7 +5,7 @@
 - software development
 - mathematics
 - system scripting.
-### Quick start
+### Quick start with Colab
 - PIP : https://www.w3schools.com/python/python_pip.asp
 ```
 if 5 > 2:
