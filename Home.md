@@ -5,8 +5,8 @@
 ### 적용 가능 분야
 - web development (server-side)
 - software development
-- mathematics
-- system scripting.
+- mathematics, system scripting
+- Artificial Intelligence (AI)
 ### Quick start with Colab
 - PIP : https://www.w3schools.com/python/python_pip.asp
 ```
