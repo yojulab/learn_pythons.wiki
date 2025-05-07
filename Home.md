@@ -1,5 +1,6 @@
 ## Computer Language : Class = Function + (Variables + Primetives)
 - official : https://www.python.org/
+  + versions : https://devguide.python.org/versions/#python-release-cycle
 ### 적용 가능 분야
 - web development (server-side)
 - software development
