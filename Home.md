@@ -1,6 +1,7 @@
 ## Computer Language : Class = Function + (Variables + Primetives)
 - official : https://www.python.org/
   + versions : https://devguide.python.org/versions/#python-release-cycle
+  + setup configs : **[install with uv](https://wikidocs.net/238310)**, [pure python](https://www.python.org/downloads/), (anaconda)[https://anaconda.org/]
 ### 적용 가능 분야
 - web development (server-side)
 - software development
