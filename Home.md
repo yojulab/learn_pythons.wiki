@@ -1,4 +1,4 @@
-- [파이썬 기초 강의 문서 구조화 가이드](https://www.genspark.ai/agents?id=46b1e993-af6e-457d-a19c-3f9a80657ead)
+- [파이썬 기초 강의 문서 구조화 가이드](https://nkrcoxgx.gensparkspace.com/)
 
 ## Computer Language : Class = Function + (Variables + Primetives)
 - official : https://www.python.org/
